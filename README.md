@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **kvmm has moved to Tangled: <https://tangled.org/justingarrison.com/kvmm>**
+>
+> New releases and the latest code are there, and the container image is now `public.ecr.aws/jg/kvmm`. `brew install rothgar/tap/kvmm` already uses it. This GitHub copy is archived, and its old releases stay available.
+
 # KVMM - KVM Manager
 
 ![KVMM Screenshot](kvmm.png)
